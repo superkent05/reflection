@@ -1,0 +1,5 @@
+ru\example\injector\InjectorTest$1SimpleBean.class
+ru\example\injector\InjectorTest$TestBean.class
+ru\example\injector\InjectorTest.class
+ru\example\injector\InjectorTest$1NoInjectableFields.class
+ru\example\injector\TestUtils.class
